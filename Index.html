@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Alemão Pinturas | Gesso e Drywall Profissional</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b0b0b;
+  color: white;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(90deg, #f5c542, #e0a800);
+  padding: 15px;
+  text-align: center;
+  font-weight: bold;
+  color: black;
+  font-size: 18px;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.topo {
+  color: #f5c542;
+  font-size: 14px;
+}
+
+.titulo {
+  font-size: 26px;
+  background: linear-gradient(90deg, #f5c542, #fff, #f5c542);
+  background-size: 200%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: brilho 3s infinite linear;
+}
+
+@keyframes brilho {
+  100% {background-position: 200%;}
+}
+
+.subtitulo {
+  color: #ccc;
+}
+
+/* BOTÃO */
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 16px 28px;
+  background: linear-gradient(45deg, #f5c542, #ffd700, #f5c542);
+  background-size: 200%;
+  color: black;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 12px;
+  box-shadow: 0 0 10px #f5c542;
+  animation: brilhoBtn 3s linear infinite, pulsar 1.5s infinite;
+}
+
+@keyframes brilhoBtn {
+  100% { background-position: 200%; }
+}
+
+@keyframes pulsar {
+  50% { transform: scale(1.05); }
+}
+
+/* SERVIÇOS */
+.servicos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background: #161616;
+  margin: 10px;
+  width: 260px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #f5c542;
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+/* PAGAMENTO */
+.pagamento {
+  text-align: center;
+  margin: 30px;
+}
+
+/* BOTÃO GALERIA */
+.ver {
+  text-align: center;
+  margin: 30px;
+}
+
+.ver button {
+  padding: 12px 20px;
+  background: #f5c542;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* MODAL */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  inset: 0;
+  background: rgba(0,0,0,0.9);
+}
+
+.modal-content {
+  position: relative;
+  margin: 8% auto;
+  background: #111;
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%;
+  max-height: 80%;
+  overflow-y: auto;
+}
+
+/* GALERIA */
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.galeria img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* FECHAR */
+.fechar {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* BOTÃO MODAL */
+.btn-modal {
+  display: block;
+  margin-top: 20px;
+  padding: 15px;
+  background: #25d366;
+  color: white;
+  text-align: center;
+  border-radius: 10px;
+  text-decoration: none;
+}
+
+/* WHATSAPP FIXO */
+.whatsapp {
+  position: fixed;
+  bottom: 200px;
+  right: 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #25d366;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  animation: pulse 2s infinite;
+  z-index: 10000;
+}
+
+@keyframes pulse {
+  50% { transform: scale(1.05); }
+}
+
+/* CARTÃO */
+.cartao-section {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.cartao-img {
+  width: 90%;
+  max-width: 420px;
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(245,197,66,0.6);
+  transition: 0.4s;
+}
+
+.cartao-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 40px rgba(245,197,66,1);
+}
+
+.cartao-texto {
+  margin-top: 15px;
+  color: #ccc;
+  font-size: 14px;
+}
+
+/* FOOTER */
+.footer-neon {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  animation: neon 2s infinite alternate;
+}
+
+@keyframes neon {
+  from { text-shadow: 0 0 5px #f5c542; }
+  to { text-shadow: 0 0 20px #f5c542; }
+}
+</style>
+</head>
+
+<body>
+
+<header>Alemão Pinturas • Gesso & Drywall</header>
+
+<section class="hero">
+<p class="topo">✔ Especialista em acabamento profissional</p>
+
+<h1 class="titulo">Transforme seu ambiente com acabamento de alto padrão 🔥</h1>
+
+<p class="subtitulo">Qualidade, rapidez e resultado impecável</p>
+
+<a class="btn" href="https://wa.me/5511976447148">
+📲 Solicitar orçamento agora
+</a>
+</section>
+
+<section class="servicos">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c">
+<div class="card-content">Sanca de Gesso</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85">
+<div class="card-content">Rebaixamento de Teto</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+<div class="card-content">Drywall</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511">
+<div class="card-content">Iluminação Embutida</div>
+</div>
+
+</section>
+
+<section class="pagamento">
+<h2>💳 Crédito | Débito | Pix</h2>
+</section>
+
+<!-- CARTÃO PROFISSIONAL -->
+<section class="cartao-section">
+
+<h2 style="color:#f5c542;">📇 Atendimento Profissional</h2>
+
+<img 
+src="https://i.postimg.cc/VNGjNhf5/IMG-20260415-WA0160-(1).jpg" 
+class="cartao-img"
+>
+
+<p class="cartao-texto">
+Fale direto no WhatsApp e solicite seu orçamento agora mesmo.
+</p>
+
+<a class="btn" href="https://wa.me/5511976447148">
+📲 Falar no WhatsApp
+</a>
+
+</section>
+
+<footer class="footer-neon">
+📍 Vila Bela - São Paulo  
+<br>📞 (11) 97644-7148  
+<br>🚀 Atendimento rápido e garantia
+</footer>
+
+<a class="whatsapp" href="https://wa.me/5511976447148">
+💬
+</a>
+
+<script>
+function abrirModal() {
+  document.getElementById("modal").style.display = "block";
+}
+
+function fecharModal() {
+  document.getElementById("modal").style.display = "none";
+}
+
+function fecharFora(e) {
+  if(e.target.id === "modal"){
+    fecharModal();
+  }
+}
+</script>
+
+</body>
+</html>
